@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maintenance</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50:   '#f2f9fd',
+              100:  '#e4f1fa',
+              200:  '#c3e3f4',
+              300:  '#8eceeb',
+              400:  '#52b4de',
+              500:  '#2b9bcc',
+              600:  '#1c7dad',
+              700:  '#18638b',
+              800:  '#185574',
+              900:  '#194761',
+              950:  '#112d40',
+              1500: '#25506e',
+            },
+            logoSecondary: '#1c7dad',
+            main: '#1c7dad',
+          },
+        },
+      },
+    }
+  </script>
+  <style type="text/tailwindcss">
+    .fancytitle {
+      background: linear-gradient(
+        to right,
+        theme('colors.main') 15%,
+        theme('colors.logoSecondary') 50%,
+        theme('colors.main') 90%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: red;
+      font-size: 24px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body class="m-0 font-sans bg-primary-950 text-primary-50 flex items-center justify-center h-screen">
+  <div class="text-center max-w-lg w-full mx-4 px-10 py-10 bg-white rounded-2xl shadow-[0_10px_40px_rgba(0,0,0,0.3)]">
+    <div class="flex items-center justify-center gap-3 mb-4">
+      <img src="favicon.svg" alt="icon" class="w-16 h-16 object-contain" />
+      <div class="fancytitle">Pathoplexus</div>
+    </div>
+
+    <h1 class="text-[2rem] font-bold mb-4 text-primary-700">🚧 We're migrating</h1>
+
+    <p class="text-[1.1rem] text-gray-800 leading-relaxed">
+      Our platform is currently undergoing maintenance.<br><br>
+      Expected downtime: <span class="text-primary-600 font-medium">~1 hour</span>.<br><br>
+      Thanks for your patience — we'll be back shortly.
+    </p>
+  </div>
+</body>
+</html>
